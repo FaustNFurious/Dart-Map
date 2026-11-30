@@ -25,5 +25,9 @@ void main(List<String> arguments) {
   books['J.K. Rowling'] = 'Harry Potter and the Chamber of Secrets';
   print('\nDopo l\'aggiornamento del titolo:');
   print(books);
-  
+
+  // Verifica containsKey e containsValue
+  print(books.containsKey('Orwell'));
+  print(books.containsValue('1984'));
+
 }
