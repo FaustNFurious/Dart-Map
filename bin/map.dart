@@ -7,7 +7,7 @@ void main(List<String> arguments) {
   Map<String, String> books = {
     'J.K. Rowling': 'Harry Potter',
     'J.R.R. Tolkien': 'The Lord of the Rings',
-    'Moby Dick': 'Herman Melville'
+    'Herman Melville': 'Moby Dick'
   };
 
   // Stampa della mappa dei libri
@@ -16,4 +16,14 @@ void main(List<String> arguments) {
     print('Author: $author, Title: $title');
   });
 
+  // Aggiunta di una nuova coppia autore-titolo
+  books['Orwell'] = '1984';
+  print('\nDopo l\'aggiunta di Orwell:');
+  print(books);
+
+  // Aggiornamento del titolo di un autore già presente
+  books['J.K. Rowling'] = 'Harry Potter and the Chamber of Secrets';
+  print('\nDopo l\'aggiornamento del titolo:');
+  print(books);
+  
 }
